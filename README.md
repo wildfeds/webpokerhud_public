@@ -1,8 +1,9 @@
-# WebPokerHud
+# WebPokerHud — free Bovada HUD for Firefox and Chrome
 
-**A live poker HUD that runs in your browser.** Session stats over every
-seat, every hand you play saved locally, and real analysis of your own
-game — free, open source, nothing to install on your OS.
+**A live poker HUD for Bovada that runs in your browser.** Session stats
+over every seat, every hand you play saved locally, real analysis of your
+own game, and a hand history converter for PokerTracker 4, Hand2Note and
+Holdem Manager — free, open source, nothing to install on your OS.
 
 [![Firefox Add-on](https://img.shields.io/amo/v/webpokerhud?label=Firefox%20Add-on&logo=firefox-browser)](https://addons.mozilla.org/firefox/addon/webpokerhud/)
 [![Users](https://img.shields.io/amo/users/webpokerhud?label=users)](https://addons.mozilla.org/firefox/addon/webpokerhud/)
