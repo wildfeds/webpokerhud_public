@@ -49,7 +49,7 @@ Then open a cash table — the HUD attaches by itself.
   yours.
 - **Pro (optional, prepaid)** — server-side position stats, starting-hand
   matrix, session tracking and trend charts. The free tier needs no
-  account and never talks to a server.
+  account.
 
 ### What it deliberately doesn't do
 
@@ -67,10 +67,11 @@ yet — the [roadmap](https://webpokerhud.com) lists what ships next.
 
 ## Privacy
 
-Hands are stored in your browser and statistics are computed locally.
-Nothing leaves your machine unless you open the analysis panel (hands are
-then sent to our API, processed in memory, never stored) or sign in for
-Pro. No ads, no trackers. Policy: [webpokerhud.com/privacy](https://webpokerhud.com/privacy).
+Hands are stored in your browser, and the HUD and popup statistics are
+computed there. Nothing leaves your machine unless you open the analysis
+panel, on Free or Pro (your hands are then sent to our API, processed in
+memory, never stored), or sign in for Pro.
+No ads, no trackers. Policy: [webpokerhud.com/privacy](https://webpokerhud.com/privacy).
 
 ## How it works
 
